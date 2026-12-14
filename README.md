@@ -143,4 +143,5 @@ This is an educational prediction example and not a real lending decision.
 ##   Author
 
 Prithika C
+
 Interested in Data Analytics, Python, SQL, Power BI and Machine Learning.
